@@ -1,0 +1,2 @@
+# triangle
+pascal's triangle
